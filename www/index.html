@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Dark Haveli</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:sans-serif;color:#eee;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;position:fixed;inset:0}
+.fx{position:fixed;inset:0;pointer-events:none}
+#vig{background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.85) 100%)}
+#dmg{background:radial-gradient(ellipse at center,transparent 30%,#a00 100%);opacity:0}
+#hud{position:fixed;top:8px;left:12px;font-size:14px;text-shadow:0 0 4px #000;line-height:1.5}
+#bat{position:fixed;top:10px;right:14px;width:110px;height:10px;border:1px solid #888;background:#111}
+#batf{height:100%;width:100%;background:#e8c547}
+#inv{position:fixed;top:26px;right:14px;font-size:14px}
+#prompt{position:fixed;bottom:34%;width:100%;text-align:center;font-size:18px;color:#ffd;text-shadow:0 0 6px #000}
+#toast{position:fixed;top:30%;width:100%;text-align:center;font-size:20px;opacity:0;transition:opacity .4s;text-shadow:0 0 6px #000}
+#stick{position:fixed;left:24px;bottom:24px;width:150px;height:150px;border-radius:50%;border:2px solid #fff4;background:#fff1}
+#knob{position:absolute;left:50px;top:50px;width:50px;height:50px;border-radius:50%;background:#fff5}
+#look{position:fixed;right:0;top:0;width:55%;height:100%}
+.b{position:fixed;width:64px;height:64px;border-radius:50%;border:2px solid #fff6;background:#0008;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;text-align:center}
+#bAct{right:28px;bottom:40px;width:84px;height:84px;font-size:15px}
+#bTorch{right:130px;bottom:30px}#bRun{right:28px;bottom:140px}#bThrow{right:130px;bottom:104px}#bQ{right:14px;top:44px;width:52px;height:30px;border-radius:8px}
+#ov{position:fixed;inset:0;background:#000d;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:9;padding:20px}
+#ov h1{color:#b11;font-size:38px;margin:0 0 10px}
+#ov p{max-width:520px;font-size:14px;color:#bbb}
+#go{padding:14px 40px;font-size:20px;background:#811;color:#fff;border:0;border-radius:10px}
+</style></head><body>
+<div id="vig" class="fx"></div><div id="dmg" class="fx"></div>
+<div id="hud"><div id="m1"></div><div id="m2"></div><div id="m3"></div></div>
+<div id="bat"><div id="batf"></div></div><div id="inv"></div>
+<div id="prompt"></div><div id="toast"></div>
+<div id="look"></div>
+<div id="stick"><div id="knob"></div></div>
+<div id="bAct" class="b">Open</div><div id="bTorch" class="b">Torch</div>
+<div id="bRun" class="b">Run</div><div id="bThrow" class="b">Throw<br>bottle</div><div id="bQ" class="b">Med</div>
+<div id="ov"><h1 id="ovt">Dark Haveli</h1>
+<p id="ovp">You are trapped in the haveli. Find 3 keys, start the generator with a fuse and diesel, then open the north door and run. Running makes noise and the ghost hears it. You can hide in a wardrobe. Throw a bottle to distract her.</p>
+<button id="go">Start</button></div>
+<script src="js/three.min.js"></script>
+<script src="js/game.js"></script>
+</body></html>
