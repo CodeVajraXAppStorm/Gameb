@@ -1,0 +1,6 @@
+{
+  "appId": "com.gameb.haveli",
+  "appName": "Dark Haveli",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
